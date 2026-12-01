@@ -174,6 +174,15 @@ spraying spreads contamination and whether wastewater recovery is needed.
 
 The chassis should leave room for this system's weight, power and size.
 
+**Owner confirmation (2026-12-01):** the owner currently pressure-washes smears off
+the turf after scooping. A later version should do the same job on board: a
+washer with soap and a splash guard that washes the scooped areas. The chassis
+must therefore be designed from the start for a substantial payload (water,
+pump, soap, hopper, collection module) while staying cheaper to build than
+commercial alternatives. Design notes: water dominates the payload (1 L = 1 kg),
+so plan for refilling at the base station rather than one large tank; test
+low-pressure washing with an enzyme turf cleaner before committing to a pump.
+
 ## 7. Mobility System
 
 No stair climbing initially. Priorities: low cost, adequate traction, precise
@@ -183,7 +192,8 @@ enough payload capacity, outdoor durability.
 Differential drive with two geared DC motors with encoders has been discussed;
 2WD, 4WD and other inexpensive configurations should be evaluated first. Avoid
 expensive commercial robotics platforms unless demonstrably cheaper than building.
-Motor selection must account for loaded weight, wheel diameter, terrain, slopes,
+Candidate to evaluate first: used hoverboard hub motors (strong, cheap, built-in
+wheels and hall sensors; open-source FOC controller firmware). Motor selection must account for loaded weight, wheel diameter, terrain, slopes,
 collection forces, and water capacity.
 
 ## 8. Electronics and Software
