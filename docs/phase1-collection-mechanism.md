@@ -1,0 +1,227 @@
+# Phase 1 — Manual Collection Mechanism: Review and Recommendation
+
+> **Status: proposal.** Nothing here has been built, measured or tested. All
+> dimensions are provisional until [`measurements.md`](measurements.md) is filled in.
+> Covers brief §13 steps 1–5 and 10. CAD (step 6–7), BOM (step 8) and assembly
+> instructions (step 9) come after measurements.
+
+## 1. Summary
+
+**Recommended concept: one floating "collection head" on a single pivot.**
+
+- The tray hangs from an arm that pivots behind it. Lifting the arm tilts the tray
+  back (waste stays in); continuing the swing up and over the top inverts the tray
+  over a bin behind the pivot. **Lift and dump become one motion.**
+- The scraper rides on a drawer slide mounted **on the tray arm**, so the whole
+  head moves as one unit and never collides with itself during the dump.
+- The scraper hangs from a hinge on the slide carriage and rests on the ground
+  under its own weight.
+- **Gravity supplies the ground pressure; actuators only lift.** Downforce is set
+  with bolt-on weights, not springs. This is what gives terrain-following without
+  a suspension or gimbal.
+
+Three movements, as in the brief, but each is simple: arm angle (1 pivot),
+scraper extension (1 drawer slide), scraper lift (1 hinge). The head attaches to
+the future chassis at one pivot axis, so it stays a self-contained module.
+
+## 2. Assumptions worth challenging
+
+### 2.1 Don't push the tray down with the mechanism — let it rest
+
+By hand, you push down. A motor that *positions* the tray can't copy that: where
+the ground rises, it drives the edge into the turf; where it dips, the edge lifts
+and waste goes underneath.
+
+Instead, the arm is **free to fall** onto the ground and rests there under its own
+weight plus adjustable weights (washers, a steel bar). The lift linkage has
+**lost motion** (a slot or a cord) so it can pull the arm up but can never push it
+down. Result:
+
+- Ground pressure is constant and repeatable regardless of terrain height.
+- Downforce is tuned with a wrench, no springs to size.
+- A future motor can't damage the turf or stall against the ground.
+- It satisfies the brief's "no complicated suspension" rule.
+
+The handle's own flex still provides side-to-side compliance (one corner of the
+tray lip higher than the other), which the pivot doesn't. **Keep it and test it.**
+
+### 2.2 "Raise, lower and rotate the tray" is probably one motion, not two
+
+With the pivot behind the tray, raising the arm tilts the tray backward, which
+keeps waste in it while lifting. Swinging past vertical (roughly 150–180°, to be
+confirmed in CAD) turns the open mouth downward over a bin behind the pivot. A
+second, independent tray-tilt axis is only needed if testing shows the tray must
+lift *without* tilting. Saving a degree of freedom saves a motor, a driver, a
+sensor and a failure mode.
+
+### 2.3 An overhead scraper rail collides with the dump
+
+If the scraper slide is fixed to the frame above the tray, the tray swings
+through it when dumping. Options are to mount the scraper elsewhere (complicated
+geometry) or mount it **on the tray arm** so it travels with the tray. The second
+is simpler and drives the recommendation. A side benefit: during the dump, the
+scraper is right there and could later help scrape the tray clean.
+
+### 2.4 The scraper should float too
+
+300 mm out from the tray, the ground isn't at the same height as under the tray,
+and the slide tilts a few degrees as the arm follows the terrain (3° at 300 mm ≈
+16 mm). A scraper held at a fixed height would miss or dig. Hanging it from a hinge
+so it rests on the ground under its own weight removes the problem; a cord lifts it.
+
+### 2.5 Sweep direction
+
+The tray's open lip faces **away** from the robot. The scraper reaches out over
+the waste, drops on the far side and pulls back toward the tray — the same "rake
+toward you" motion as by hand. The robot then approaches waste head-on. Two
+consequences:
+
+- On the way out, the scraper must be lifted higher than the tallest waste.
+  Lift height is a parameter (`scraper_clearance`), provisional 80 mm.
+- Required slide travel ≈ tray gap + waste length + far margin + stop margin.
+  With 10 + 150 + 20 + ~20 mm that is ~200 mm; the 300 mm figure leaves margin.
+  Real waste sizes should be measured (see measurements.md §5).
+
+### 2.6 10 mm placement accuracy is a Phase 4 problem — design for slop
+
+A mobile robot guided by a camera will not reliably place the tray 10 mm from
+anything. Since the scraper pushes the waste into the tray anyway, the mechanism
+should tolerate a gap of 10–50 mm. Prefer stopping too far away over running the
+tray into the waste. This doesn't change Phase 1 hardware, but test the larger
+gaps in Phase 1 so we know the tolerance.
+
+### 2.7 Cases this approach may not handle
+
+Worth knowing now so they aren't surprises later:
+
+- **Soft or loose waste**: the scraper will smear it. Phase 5 (washing) is the
+  real answer; Phase 1 should note how bad it is.
+- **Waste frozen to turf** in winter: the scraper may not dislodge it.
+- **Waste on landscaping rocks**: the tray lip can't seal against rocks. Suggest
+  limiting the first robot to turf areas.
+- **Waste against walls, fences or plants**: the scraper needs room beyond the
+  far edge.
+
+### 2.8 Keep dirty parts low and moving parts high
+
+Drawer slides and pivots hate grit and moisture. Mount the slide on top of the
+arm, well above the tray; only the hinged scraper arm and the tools reach the
+ground. Everything that touches waste should be aluminum or stainless and easy to
+remove. The tools' push-button connectors are a gift here: keep them as
+quick-release joints so the tray and scraper can come off for washing.
+
+### 2.9 Budget sanity check
+
+Phase 1 at $30–50 is realistic if wood is used for the test frame and the tools are
+reused. Later phases look tight but plausible for DIY; the biggest risks are drive
+motors with encoders (often $30–60 each from reputable suppliers) and the vision
+computer. Revisit with real quotes after Phase 2.
+
+## 3. Configurations evaluated
+
+| | A. Floating head, slide on arm (recommended) | B. Tray arm + frame-mounted scraper slide | C. Clamshell (two pivot arms close) | D. Gantry (both tools on one rail) |
+|---|---|---|---|---|
+| Movements | arm pivot, slide, scraper hinge | same, separated | 2 pivots | 2 carriages + tray lift/dump |
+| Dump | swing over the top, clear | **tray hits the scraper rail** unless dumped sideways | must lift whole clamshell | needs a separate dump axis |
+| Terrain following | both tools float | tray floats; scraper height fixed to frame | arcs dig or lift at ends of travel | rail must be parallel to ground |
+| Adjustable gap | yes (slide travel) | yes | limited by arc geometry | yes |
+| Contamination | slide high above tray | slide high above tray | pivots high, simple | rail near ground |
+| Parts / cost | 1 slide, 2 hinges, 1 pivot | 1 slide, 2 pivots, bigger frame | 2 pivots — cheapest | long rail, 2 carriages — most |
+| Fabrication | flat bar, bolts, clamps | same + taller frame | flat bar, bolts | precise rail alignment |
+| Becomes part of robot | yes, one bolt-on module | frame becomes chassis-dependent | yes | awkward |
+
+**Why not C?** A clamshell is the simplest mechanism, but each tool moves on an
+arc, so it can't keep a flat edge on the ground through a long sweep and can't
+easily adapt to waste size. It's worth a 15-minute cardboard or wood mockup: if
+it works better than expected on turf, it wins on cost.
+
+**Why not B?** It's the easiest to build for a *manual* rig (tools are independent),
+but the dump collision means rebuilding for Phase 2. That violates "prototypes
+should become part of the finished robot."
+
+## 4. Recommended concept in detail
+
+```
+           side view, tray lowered (not to scale)
+
+     lift cord                 slide carriage (moves along arm)
+         \                     |  hinge
+          \    ===============[=]==============   <- drawer slide on top of arm
+   pivot o----------------------------------\
+   (on frame)     tray arm (flat bar)       \  <- clamped handle section
+       |                                  ___\____
+   bin |                    scraper ->   |        \_   tray, lip facing away
+  [___]|                    (hangs)      |          \
+ ======================================================  ground
+```
+
+Major parts (all sizes TBD after measurements):
+
+| Item | Purpose | Likely hardware |
+|---|---|---|
+| Test frame | stands in for the chassis; holds the pivot at chassis height | 2×4 / plywood, later replaced by the chassis |
+| Main pivot | arm rotation | 1/4" or 5/16" bolt, nylon or bronze bushings, nylock nut, 2 steel angle brackets |
+| Tray arm | carries tray, slide, weights | aluminum flat bar or 3/4"–1" square tube |
+| Tray mount | attaches the tool without modifying it | short section of the original handle clamped with 2 conduit/pipe clamps or U-bolts |
+| Scraper slide | adjustable sweep | 1 full-extension ball-bearing drawer slide, ≥300 mm travel (e.g. 14"/350 mm) |
+| Scraper hinge | lets scraper rest on ground / lift | small steel door or butt hinge on a carriage plate |
+| Scraper mount | same as tray mount | handle section + clamps |
+| Downforce weights | tune ground pressure | large fender washers or steel bar on a bolt |
+| Manual controls | Phase 1 operation | lever extension on arm, pull cords for scraper lift and slide |
+| Bin | catch dump | bucket behind the pivot |
+
+### Key parameters (provisional, to be driven by measurements)
+
+`pivot_height`, `arm_length`, `arm_angle_down` (when tray is flat on ground),
+`handle_section_length` (sets compliance), `slide_travel`, `slide_mount_offset`,
+`scraper_arm_length`, `scraper_clearance`, `downforce_mass`, `dump_angle`,
+`bin_position`. These go in the FreeCAD parameter spreadsheet with a status column
+(`measured` / `provisional` / `derived`).
+
+## 5. Path to motorization (Phase 2)
+
+Each Phase 1 motion maps to one actuator, and none need the frame redesigned:
+
+| Motion | Phase 1 (manual) | Phase 2 candidate | Notes |
+|---|---|---|---|
+| Arm lift + dump (~180°) | lever / handle | 12 V worm-gear motor at the pivot (self-locking, holds without power) driving through a lost-motion coupling; pot or limit switches for position | A linear actuator is simpler but can't easily give ~180°; fine if the dump can be done in ≤110° |
+| Scraper extend/retract | pull cords | small gearmotor with a cord loop over two pulleys, or a GT2 belt; limit switches at both ends | Cord loop is cheapest and tolerates dirt |
+| Scraper lift | pull cord | waterproof hobby servo pulling the cord (lift only) | Lost motion keeps the servo from pushing down |
+
+**Measure before buying motors:** during Phase 1, use a luggage scale on each cord
+or lever to record the peak force for each motion. Motor torque = force × lever
+arm × safety factor (≈2).
+
+### Where a 3D printer would actually pay off
+
+Not needed for Phase 1. Later candidates, in order of value:
+
+1. Cord pulleys and idlers for the slide drive (bought ones are cheap, but
+   printed ones can integrate the mount).
+2. Sensor and limit-switch brackets, encoder mounts, cable guides.
+3. Camera mounts and small electronics enclosures.
+
+Each of these also has a hand-tool alternative (bent aluminum, project boxes,
+off-the-shelf pulleys). Revisit after Phase 2, when there's a real count of custom
+brackets to compare against a printer's cost.
+
+## 6. Phase 1 test plan (draft)
+
+| # | Test | How | Records |
+|---|---|---|---|
+| T1 | Handle flex | clamp a handle section horizontally, hang a known weight at the end | deflection vs. length and load |
+| T2 | Manual downforce | press the tray onto a bathroom scale on turf the way you normally do | typical and max force (kg) |
+| T3 | Floating tray seal | rig only, tray resting with different weights, on flat and uneven turf | gap under lip (feeler/card test) |
+| T4 | Sweep quality | stand-ins first (modeling clay, wet sand balls), then real waste with gloves | angle, weight, gap that work; smearing |
+| T5 | Dump | swing the arm through the dump | does everything fall out? at what angle? |
+| T6 | Uneven terrain | repeat T3–T4 on the worst patches | failure cases |
+| T7 | Operating forces | luggage scale on each control cord/lever | peak forces for motor sizing |
+| T8 | Placement tolerance | T4 with tray gaps of 10, 30, 50 mm | largest gap that still works |
+
+## 7. Next steps
+
+1. Fill in [`measurements.md`](measurements.md) and add photos to `references/`.
+2. Do tests T1 and T2 (no rig needed).
+3. Build a quick parametric FreeCAD model of concept A with provisional
+   parameters, check the dump swing for collisions, and update with real numbers.
+4. Then: BOM, purchase list, assembly instructions.

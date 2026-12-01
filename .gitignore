@@ -1,0 +1,14 @@
+# FreeCAD backups
+*.FCBak
+*.FCStd1
+*.FCStd2
+# Python
+__pycache__/
+*.pyc
+.venv/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+# Claude Code local settings
+.claude/settings.local.json
