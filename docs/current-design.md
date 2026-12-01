@@ -3,7 +3,9 @@
 > **Read this first.** Where any other doc disagrees, this one wins. Updated
 > 2026-12-01 after [`design-review.md`](design-review.md). Everything here is
 > provisional until the V0 mockup and V1 tests confirm it. Requirements and
-> history: [`project-brief.md`](project-brief.md), [`decisions.md`](decisions.md).
+> history: [`project-brief.md`](project-brief.md), [`decisions.md`](decisions.md) (D35 adopts this design).
+> The 2-motor CAD concept in [`cad-models.md`](cad-models.md) (D33) is superseded here;
+> its CAD confirmed the tip-geometry problem (D34).
 
 ## Operating assumptions
 
