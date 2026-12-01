@@ -10,6 +10,7 @@ ground — an outdoor robot vacuum and mop for the yard.
 - [`docs/project-brief.md`](docs/project-brief.md) — goals, constraints, phases (working draft)
 - [`docs/phase1-collection-mechanism.md`](docs/phase1-collection-mechanism.md) — mechanism review and recommended concept
 - [`docs/measurements.md`](docs/measurements.md) — measurements needed from the real tools and yard
+- [`docs/washing-notes.md`](docs/washing-notes.md) — washing baseline and test plan (later phase)
 - [`docs/decisions.md`](docs/decisions.md) — decision log
 
 ## Repository layout
