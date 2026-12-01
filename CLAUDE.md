@@ -6,8 +6,8 @@ constraints, `docs/phase1-collection-mechanism.md` for the current design work a
 
 ## Ground rules
 
-- **Never invent dimensions for real parts** (the Misopily tray, scraper, handles,
-  purchased hardware). If a value isn't in `docs/measurements.md` or a datasheet in
+- **Never invent dimensions for real parts** (the Pawler tray, rake, spade,
+  handles, purchased hardware). If a value isn't in `docs/measurements.md` or a datasheet in
   `references/`, use a clearly named provisional parameter and say it's provisional.
 - **No 3D-printed parts by default.** The owner has no printer yet but would buy one
   if it saves money; when a printed part would clearly help, explain why and offer

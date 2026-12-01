@@ -74,16 +74,24 @@ be considered for a future version.
 
 Already owned:
 
-**Misopily Detachable Metal Rake and Tray Set Pooper Scooper for Dogs**
-- Model: SA1128B677
-- Retailer: Home Depot — https://www.homedepot.com/p/342564916
+**Pawler Dog Pooper Scooper — Rake, Spade & XL Tray set**
+- Amazon ASIN B09TQ75L6R, model PWR-PET-PprScpr-RkeSpd
+- https://www.amazon.com/dp/B09TQ75L6R
 
-The set includes a larger metal collection tray and a smaller metal scraping
-tool. Both have detachable metal handles joined by spring-loaded push-button tube
-connectors. We reuse these tools rather than manufacture custom collection heads.
+> Correction: the first brainstorm named the Misopily rake-and-tray set (Home
+> Depot SA1128B677) by mistake. The tools actually owned are the Pawler set.
 
-**Tube diameters, head dimensions and connector dimensions have not been measured
-yet.** See [`measurements.md`](measurements.md).
+The set includes a larger metal collection tray, a rake and a spade. The handles
+join with spring-loaded push-button ("push and click") tube connectors. We reuse
+these tools rather than manufacture custom collection heads. Either the rake or
+the spade can serve as the "scraper" in this document; which works better is a
+Phase 1 test question.
+
+What the listings say (**not measured**, see [`measurements.md`](measurements.md)):
+"9\" x 9.5\" tray" (≈229 × 241 mm, which side is which not stated), "36+\"
+handle", "metal and aluminum build", 3.2 lb shipping weight for the set.
+**Handle tube diameter, number of handle sections, rake/spade head sizes and tray
+wall height are not published and must be measured.**
 
 ### Important mechanical characteristics
 

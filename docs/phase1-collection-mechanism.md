@@ -117,6 +117,27 @@ reused. Later phases look tight but plausible for DIY; the biggest risks are dri
 motors with encoders (often $30–60 each from reputable suppliers) and the vision
 computer. Revisit with real quotes after Phase 2.
 
+### 2.10 Observations from a yard photo (multi-day buildup)
+
+A photo of the turf area after several days showed:
+
+- **Dozens of deposits on a small patch**, many broken into 2–4 cm fragments, some
+  touching. A find-measure-place-sweep-dump cycle per pile would take dozens of
+  cycles, and "one pile" is poorly defined for vision. If the robot runs only every
+  few days, **sweeping in strips** (full slide travel, every strip) may beat
+  pile-by-pile pickup. Concept A can do either, so this is mainly a software and
+  operating-schedule question — but it affects tray capacity and bin size.
+- **Mostly dry, crumbly waste** (easy to rake), plus a few soft smeared piles
+  (washing phase). Small fragments may slip between rake teeth: test the spade
+  as well as the rake (decision D9).
+- **Garden hoses across the turf and through the waste.** The tray can't seal over a
+  hose, and the scraper or wheels could snag and drag it. Cheapest fix: hose reel or
+  edge routing (D11). Otherwise hoses become a vision/avoidance requirement.
+- **Waste on gravel and against the wall.** Brown-on-gravel is low contrast and the
+  tray can't seal on rock — reinforces "turf only" for the first robot.
+- **Snow patches** on the turf: waste on snow is easy to see, but snow under the tray
+  changes ground contact.
+
 ## 3. Configurations evaluated
 
 | | A. Floating head, slide on arm (recommended) | B. Tray arm + frame-mounted scraper slide | C. Clamshell (two pivot arms close) | D. Gantry (both tools on one rail) |
