@@ -14,7 +14,7 @@
 
 ## Blocking measurements
 
-1. ✅ ~~**Handle tube outer diameter**~~ ≈ 1 in (owner approx.) — covered by an assorted clamp pack.
+1. ✅ ~~**Handle tube outer diameter**~~ ≈ 1 in across (owner confirmed) — assorted clamp pack covers 7/8–1-1/8 in either way.
    Original note: (tray handle and spade/rake handle) — sets the
    clamp size. No calipers? Wrap a strip of paper around the tube, mark the
    overlap, measure the length and divide by 3.14.
