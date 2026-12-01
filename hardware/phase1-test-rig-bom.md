@@ -14,10 +14,12 @@
 
 ## Blocking measurements
 
-1. ⚠ **Handle tube outer diameter** (tray handle and spade/rake handle) — sets the
+1. ✅ ~~**Handle tube outer diameter**~~ ≈ 1 in (owner approx.) — covered by an assorted clamp pack.
+   Original note: (tray handle and spade/rake handle) — sets the
    clamp size. No calipers? Wrap a strip of paper around the tube, mark the
    overlap, measure the length and divide by 3.14.
-2. Length of the bottom handle section (the one attached to the tool) when the
+2. ✅ ~~Length of the bottom handle section~~ ≈ 12 in (owner approx.).
+   Original note: length of the bottom handle section (the one attached to the tool) when the
    push-button joints are separated.
 3. Where the tray flexes when pushed (tube, joints, or bracket) — sets how long a
    free handle section to keep below the clamp.
@@ -57,11 +59,11 @@ wrench (7/16 in) fits all.
 
 | # | Part | Qty | Purpose | Est. price |
 |---|---|---|---|---|
-| 18 | ⚠ Rubber-cushioned loop clamps (P-clamps), stainless, sized to handle OD | pack (need 4) | clamp tool handles without crushing them | $6–10 |
+| 18 | Rubber-cushioned loop clamps (P-clamps), stainless, **assorted pack covering ~3/4–1-1/4 in** | 1 pack (need 4 of the fitting size) | clamp tool handles without crushing them; handle OD ≈ 1 in (owner approx., could be 7/8 in) | $10–15 |
 | 19 | Digital luggage scale | 1 | force tests for motor sizing (optional: bathroom scale works for some) | $8–12 |
-| | **Subtotal** | | | **≈ $6–22** |
+| | **Subtotal** | | | **≈ $10–27** |
 
-**Estimated total ≈ $92–160.** To stay near $100: skip the luggage scale for now,
+**Estimated total ≈ $96–165.** To stay near $100: skip the luggage scale for now,
 choose the 14 in slide, buy the smallest plywood project panel, and use any scrap
 lumber you can find. Prices are rough estimates, not checked today.
 

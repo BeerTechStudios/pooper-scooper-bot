@@ -45,8 +45,8 @@ Listing says "36+\"" handle with push-pin joints. Record each handle separately 
 | Measurement | Tray handle | Rake handle | Spade handle |
 |---|---|---|---|
 | Number of sections | | | |
-| Length of each section | | | |
-| Tube outer diameter | | | |
+| Length of each section | first (tool-end) bar ≈ 12 in (≈305 mm), owner approx. | ≈ 12 in (≈305 mm), owner approx. | ≈ 12 in (≈305 mm), owner approx. |
+| Tube outer diameter | ≈ 1 in (≈25 mm), owner approx. — could be 7/8 in | ≈ 1 in, owner approx. | ≈ 1 in, owner approx. |
 | Tube wall thickness (or inner diameter) | | | |
 | Push-button: distance from tube end | | | |
 | Push-button hole diameter | | | |
