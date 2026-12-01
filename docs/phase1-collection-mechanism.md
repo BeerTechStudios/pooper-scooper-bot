@@ -339,6 +339,15 @@ Notes:
 - Placement tolerance: test 1–2 / 2–3 cm (owner technique) and also 3–5 cm (T8);
   the robot will not always hit the tight numbers.
 - Robot faces uphill when possible so the tray's open front faces uphill.
+- **Center of mass (owner priority):** the moving tools are light and travel a few
+  inches, so they barely shift the center of mass. The loads that do — hopper fill
+  and water level — go low and between the wheels; battery low and central.
+- **Maintenance (owner priority: fewer moving parts):** wear comes from parts that
+  move under load in dirt. Keep slides high inside the body, away from splash; make
+  wear parts cheap and quick to swap (drawer slides, bolted). Later option: replace
+  the scraper's two slides and two actuators with **one crank-driven loop** (down →
+  pinch → up → back) of fixed reach, with the robot repositioning for each pile —
+  decide after Phase 1 shows the needed reach.
 
 ### 3.3 Vacuum — rejected (D26)
 
