@@ -1,6 +1,6 @@
 # Notes for Claude
 
-Yard robot that collects dog waste. Read `docs/project-brief.md` for goals and
+Yard robot that collects dog waste. **Start with `docs/current-design.md` (single source of truth) and `docs/design-review.md`.** Then read `docs/project-brief.md` for goals and
 constraints, `docs/phase1-collection-mechanism.md` for the current design work and
 `docs/decisions.md` before proposing anything that contradicts an earlier decision.
 

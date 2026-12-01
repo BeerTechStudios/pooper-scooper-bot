@@ -1,5 +1,8 @@
 # Phase 1 Test Rig — Draft Parts List
 
+> ⛔ **Withdrawn — do not buy from this list.** A new list follows the V0 mockup.
+> ⚠ **Partly superseded.** For the current design read [`current-design.md`](../docs/current-design.md) and the [`design-review.md`](../docs/design-review.md). This file is kept for history and reasoning.
+
 > **Status: draft, not final.** Prices are rough typical US big-box estimates,
 > **not checked today** — verify in the cart. Sizes marked ⚠ depend on
 > measurements not yet taken. The rig is deliberately adjustable (rows of holes,

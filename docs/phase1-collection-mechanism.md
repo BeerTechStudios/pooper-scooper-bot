@@ -1,5 +1,7 @@
 # Phase 1 — Manual Collection Mechanism: Review and Recommendation
 
+> ⚠ **Partly superseded.** For the current design read [`current-design.md`](current-design.md) and the [`design-review.md`](design-review.md). This file is kept for history and reasoning.
+
 > **Update 2026-12-01 — layout changed (D25).** At the owner's challenge, the
 > recommended packaging is now the **center / under-body layout (concept E,
 > §3.1)**. The physics principles below (gravity contact, lift-only actuation,

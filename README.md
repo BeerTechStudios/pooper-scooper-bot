@@ -7,6 +7,8 @@ ground — an outdoor robot vacuum and mop for the yard.
 
 ## Start here
 
+- [`docs/current-design.md`](docs/current-design.md) — **current design, read first**
+- [`docs/design-review.md`](docs/design-review.md) — V1→V4 review: problems found and fixes
 - [`docs/project-brief.md`](docs/project-brief.md) — goals, constraints, phases (working draft)
 - [`docs/phase1-collection-mechanism.md`](docs/phase1-collection-mechanism.md) — mechanism review and recommended concept
 - [`docs/measurements.md`](docs/measurements.md) — measurements needed from the real tools and yard

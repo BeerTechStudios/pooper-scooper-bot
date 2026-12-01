@@ -1,5 +1,7 @@
 # Phase 1 — Test Rig Build and Test Guide
 
+> ⚠ **Partly superseded.** For the current design read [`current-design.md`](current-design.md) and the [`design-review.md`](design-review.md). This file is kept for history and reasoning.
+
 > ⚠ **On hold — do not build from this version.** The layout changed to the
 > under-body concept (D25). This guide will be rewritten for a compact box-frame
 > stand with the tray and spade underneath. The parts list is mostly unchanged.
