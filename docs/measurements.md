@@ -68,7 +68,8 @@ Listing says "36+\"" handle with push-pin joints. Record each handle separately 
 | Turf pile height | | |
 | Typical waste length × width × height | | rough is fine, both dogs |
 | Largest waste length | | sets slide travel |
-| Steepest slope (approx.) | | phone level app |
+| **Slope (degrees), several spots** | | **critical.** 1 m straight board down the steepest line, phone level app on it. Owner estimate: ~30° |
+| Direction of slope relative to the turf area and station spot | | sketch is fine |
 | Narrowest gap the robot must fit through | | |
 | Tallest step/edge it must cross | | |
 | Typical obstacles | | hoses, edging, rock borders… |

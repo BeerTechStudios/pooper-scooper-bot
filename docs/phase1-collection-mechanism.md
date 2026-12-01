@@ -167,6 +167,26 @@ will stay on the turf. Implications:
 - Snow patches: waste on snow is easy to see, but snow under the tray changes
   ground contact.
 
+### 2.11 Slope (owner estimate ~30°, to be measured)
+
+- **Gravity-based contact still works,** but gravity no longer points "down" relative
+  to the mechanism. Downforce becomes weight × cos(slope) (~87% at 30°), and the
+  hanging scraper is pulled 30° off its flat-ground angle — toward or away from
+  the ground depending on which way the robot faces. It may lift off facing uphill
+  or dig in facing downhill.
+- **The slide carriage** feels up to half its weight along the slide; the drive (or
+  hand cord in Phase 1) must hold it in both directions.
+- **Preferred working direction:** robot faces uphill, scraper reaches uphill past
+  the waste and pulls it downhill into the tray, so gravity helps the sweep and
+  waste rolls toward the tray, not away.
+- **Phase 1 tests T3–T6 must be run on the actual slope, facing uphill, downhill
+  and across** — not on flat ground.
+- **Chassis (Phase 3) consequences:** traction (holding still needs grip coefficient ≥ tan 30° ≈ 0.58,
+  wet or snowy turf may not provide it), tip-over (low, wide, heavy items low),
+  and a **fail-safe brake** so loss of power never lets the robot roll downhill
+  (worm-gear drive or a brake that engages when power is off; hoverboard hub motors
+  alone don't hold position).
+
 ## 3. Configurations evaluated
 
 | | A. Floating head, slide on arm (recommended) | B. Tray arm + frame-mounted scraper slide | C. Clamshell (two pivot arms close) | D. Gantry (both tools on one rail) |
