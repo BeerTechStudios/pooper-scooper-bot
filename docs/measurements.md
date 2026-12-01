@@ -72,3 +72,5 @@ Listing says "36+\"" handle with push-pin joints. Record each handle separately 
 | Narrowest gap the robot must fit through | | |
 | Tallest step/edge it must cross | | |
 | Typical obstacles | | hoses, edging, rock borders… |
+| Garden hose outer diameter | | each hose type in the yard |
+| Volume of a multi-day buildup | | e.g. collect one scene like the photo into a bucket, note litres and days since last cleanup |

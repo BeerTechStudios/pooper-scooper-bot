@@ -63,6 +63,18 @@ Initial testing: the owner's residential backyard, with two dogs.
 - Hoses and other potential obstacles.
 - Occasional snow and freezing temperatures.
 
+### Operating conditions confirmed by the owner
+
+- **Schedule:** the goal is a daily run. But if the robot is fussy or unreliable it
+  will realistically run once or twice a week or less, so **a multi-day buildup is a
+  normal operating condition, not an edge case** — see
+  [`references/yard/turf-multiday-buildup-2026-12-01.webp`](../references/yard/turf-multiday-buildup-2026-12-01.webp).
+- **Hoses:** garden hoses will lie across the turf and through the waste in normal
+  use. Tidying them is not a realistic expectation, so the robot must cope with
+  them: never snag, drag or damage a hose.
+- **Reliability and low maintenance are primary requirements.** Every failure makes
+  the owner run it less often, which makes the next job harder.
+
 The eventual robot should also support natural grass and potentially other common
 residential landscaping surfaces. It should be compact enough to navigate around
 landscaping without damaging plants or tearing up grass.

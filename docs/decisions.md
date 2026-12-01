@@ -15,5 +15,6 @@ Record decisions here as they are made, with the reason. Mark each as
 | D7 | 2026-12-01 | Open | Clamshell (concept C) worth a quick mockup before committing | Cheapest if it works on turf |
 | D8 | 2026-12-01 | Decided | FreeCAD for CAD, metric internally; real hardware modeled at its actual size (inch hardware converted to mm) | Brief §11 |
 | D9 | 2026-12-01 | Open | Rake vs. spade as the scraper tool | Yard photo shows many 2–4 cm fragments that may slip between rake teeth; test both in Phase 1 (T4) |
-| D10 | 2026-12-01 | Open | Pile-by-pile pickup vs. strip sweeping | Depends on how often the robot runs; a multi-day buildup has dozens of touching, fragmented deposits. See phase1 doc §2.10 |
-| D11 | 2026-12-01 | Open | Hose management | Hoses lie across the turf and through waste; a reel or edge routing is cheaper than hose detection |
+| D10 | 2026-12-01 | Provisional | Support both strip sweeping (dense buildup) and single-pile pickup (isolated piles) with the same mechanism | Owner targets daily runs but expects multi-day buildup to be common. See phase1 doc §2.10 |
+| D11 | 2026-12-01 | Decided | Hoses on the turf are a permanent operating condition; the robot must tolerate them | Owner: tidying hoses is not a realistic expectation |
+| D12 | 2026-12-01 | Decided | Reliability and low maintenance rank above speed and features | An unreliable robot gets run less often, so it faces harder buildup |

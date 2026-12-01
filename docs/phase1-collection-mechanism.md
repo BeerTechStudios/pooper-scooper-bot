@@ -117,26 +117,47 @@ reused. Later phases look tight but plausible for DIY; the biggest risks are dri
 motors with encoders (often $30–60 each from reputable suppliers) and the vision
 computer. Revisit with real quotes after Phase 2.
 
-### 2.10 Observations from a yard photo (multi-day buildup)
+### 2.10 Buildup and hoses are normal conditions
 
-A photo of the turf area after several days showed:
+Reference photo: [`references/yard/turf-multiday-buildup-2026-12-01.webp`](../references/yard/turf-multiday-buildup-2026-12-01.webp).
+The owner targets daily runs but expects scenes like this to be common, and hoses
+will stay on the turf. Implications:
 
-- **Dozens of deposits on a small patch**, many broken into 2–4 cm fragments, some
-  touching. A find-measure-place-sweep-dump cycle per pile would take dozens of
-  cycles, and "one pile" is poorly defined for vision. If the robot runs only every
-  few days, **sweeping in strips** (full slide travel, every strip) may beat
-  pile-by-pile pickup. Concept A can do either, so this is mainly a software and
-  operating-schedule question — but it affects tray capacity and bin size.
-- **Mostly dry, crumbly waste** (easy to rake), plus a few soft smeared piles
-  (washing phase). Small fragments may slip between rake teeth: test the spade
-  as well as the rake (decision D9).
-- **Garden hoses across the turf and through the waste.** The tray can't seal over a
-  hose, and the scraper or wheels could snag and drag it. Cheapest fix: hose reel or
-  edge routing (D11). Otherwise hoses become a vision/avoidance requirement.
-- **Waste on gravel and against the wall.** Brown-on-gravel is low contrast and the
-  tray can't seal on rock — reinforces "turf only" for the first robot.
-- **Snow patches** on the turf: waste on snow is easy to see, but snow under the tray
-  changes ground contact.
+**Buildup**
+- **Two modes, one mechanism.** Isolated piles: single-pile pickup. Dense areas:
+  sweep in strips — lower the tray, run the scraper the full slide travel, dump,
+  advance one tray width, repeat. Concept A does both; the difference is software.
+- **Capacity.** One scene like the photo is many tray loads, so each dump must be
+  quick and the bin must hold several days from two dogs. Bin volume should come
+  from measurement (measurements.md §5), not a guess.
+- **Fragments.** Many 2–4 cm pieces: the tool edge must not let small pieces slip
+  under or between teeth. Another point for the spade (D9).
+- **Reliability first (D12).** A robot that jams gets run less, which makes the
+  next job harder. Favor fewer moving parts, open designs that shed debris, and
+  parts that are easy to hose off.
+
+**Hoses**
+- **Lift-only actuation helps.** A tool that lands on a hose just rests on it rather
+  than crushing it. But the tray can't seal over a hose, so the robot should not
+  start a sweep with a hose under the tray or in the scraper's path.
+- **Force-limit the scraper slide.** If the scraper catches a hose, the drive must
+  stall or slip rather than drag it: a slip clutch or a cord drive that slips,
+  plus motor-current sensing in Phase 2.
+- **Rake teeth snag hoses; a solid spade slides over them.** Another point for the
+  spade.
+- **Phase 3 chassis requirement:** wheels must drive over a hose without kinking or
+  dragging it. Wheel diameter and ground clearance depend on hose diameter
+  (measurements.md §5).
+- **Phase 4 vision requirement:** detect hoses as obstacles and as "don't sweep
+  here" zones. Accept leaving waste that sits on top of a hose.
+
+**Also seen in the photo**
+- Mostly dry, crumbly waste (easy to sweep) plus a few soft, smeared piles
+  (washing phase).
+- Waste on gravel and against the wall: low contrast on gravel and the tray can't
+  seal on rock, which supports "turf only" for the first robot.
+- Snow patches: waste on snow is easy to see, but snow under the tray changes
+  ground contact.
 
 ## 3. Configurations evaluated
 
