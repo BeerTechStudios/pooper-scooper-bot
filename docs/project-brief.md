@@ -72,8 +72,8 @@ Initial testing: the owner's residential backyard, with two dogs.
 - **Hoses:** garden hoses will lie across the turf and through the waste in normal
   use. Tidying them is not a realistic expectation, so the robot must cope with
   them: never snag, drag or damage a hose.
-- **Slope:** the owner estimates the yard slopes at **about 30°, with no flat
-  areas** (to be measured — 30° vs. 30 % grade ≈ 17° matters enormously). A level
+- **Slope:** the owner estimates the yard slopes at **about 25° (earlier ~30°), with no flat
+  areas, and the surface is bumpy and uneven** (to be measured — 30° vs. 30 % grade ≈ 17° matters enormously). A level
   pad can be built for the base station.
 - **Reliability and low maintenance are primary requirements.** Every failure makes
   the owner run it less often, which makes the next job harder.

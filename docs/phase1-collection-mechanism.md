@@ -168,7 +168,27 @@ will stay on the turf. Implications:
 - Snow patches: waste on snow is easy to see, but snow under the tray changes
   ground contact.
 
-### 2.11 Slope (owner estimate ~30°, to be measured)
+### 2.11 Slope (working estimate ~25°, bumpy surface)
+
+Owner update: design for ~25° (earlier ~30°); the surface has bumps, dips and
+blemishes everywhere. At 25°: holding still needs grip ≥ tan 25° ≈ 0.47;
+side-tip needs center of mass height < half-track ÷ tan 25° (≈ 2.1 × half-track)
+before any margin for bumps — keep a generous margin because a bump under one
+wheel adds to the slope. Downforce ≈ weight × cos 25° ≈ 91 %.
+
+**Bumps matter for the tray seal.** The ~229 mm tray lip must sit flush across
+uneven turf. Handle flex gives some side-to-side (roll) compliance; if T3/T6 show
+it's not enough, the cheapest fix is a single bolt pivot letting the tray roll a
+few degrees about the arm's axis — one bolt, not a gimbal. Don't add it unless the
+test shows the need. The narrower scraper (135–152 mm) conforms more easily.
+
+**Measured tool weights (owner, ±0.1 lb):** tray ≈ 0.68 kg (1.5 lb), rake and
+spade ≈ 0.45 kg (1.0 lb) each. The tray's own weight presses ≈ 6 N on the ground —
+far less than a hand push, so bolt-on weight is certain (D5); T2 tells us how much.
+
+The rest of this section was written for ~30° and applies with slightly more
+margin:
+
 
 - **Gravity-based contact still works,** but gravity no longer points "down" relative
   to the mechanism. Downforce becomes weight × cos(slope) (~87% at 30°), and the

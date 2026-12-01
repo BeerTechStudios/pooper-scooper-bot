@@ -21,7 +21,7 @@ Listing says "9\" x 9.5\" tray" (≈229 × 241 mm); confirm which is width.
 | Back wall height | | |
 | Side wall height (at lip and at back) | | |
 | Lip profile | | flat? bent? sharp? photo helps |
-| Weight without handle | | |
+| Weight | **≈0.68 kg (1.5 lb ± 0.1)** | owner, 2026-12-01; with or without handle? |
 | Handle socket: outer diameter | | |
 | Socket position on tray | | distance from back wall / floor |
 | Socket angle to tray floor | | angle the handle makes when tray sits flat |
@@ -34,7 +34,7 @@ Listing says "9\" x 9.5\" tray" (≈229 × 241 mm); confirm which is width.
 | Head height | | |
 | Tooth length / count / gap between teeth | | n/a |
 | Edge profile | | |
-| Weight without handle | | |
+| Weight | **≈0.45 kg (1.0 lb ± 0.1)** | **≈0.45 kg (1.0 lb ± 0.1)** — owner, 2026-12-01; with or without handles? |
 | Handle socket outer diameter | | |
 | Socket angle to head | | |
 
@@ -71,7 +71,8 @@ Listing says "36+\"" handle with push-pin joints. Record each handle separately 
 | Turf pile height | | |
 | Typical waste length × width × height | | rough is fine, both dogs |
 | Largest waste length | | sets slide travel |
-| **Slope (degrees), several spots** | | **critical.** 1 m straight board down the steepest line, phone level app on it. Owner estimate: ~30° |
+| **Slope (degrees), several spots** | **~25° (owner working estimate)** | earlier estimate ~30°; not yet measured with a level. Surface is not a smooth plane: bumps, dips and blemishes throughout |
+| Size of bumps/dips | | rough height and spacing; e.g. lay the 1 m board and measure the biggest gap under it |
 | Direction of slope relative to the turf area and station spot | | sketch is fine |
 | Narrowest gap the robot must fit through | | |
 | Tallest step/edge it must cross | | |
