@@ -4,6 +4,9 @@
 > uses a **provisional** parameter and says so. Use mm and grams. Calipers are
 > ideal for tube diameters; a tape measure is fine for the rest.
 >
+> Listing values (provisional) are in
+> [`references/pawler-listing-specs.md`](../references/pawler-listing-specs.md).
+>
 > Please also add photos to `references/` (each tool from the front, side and top,
 > with a ruler or tape in frame, plus a close-up of a push-button connector).
 

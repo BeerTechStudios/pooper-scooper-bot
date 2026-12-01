@@ -126,7 +126,8 @@ will stay on the turf. Implications:
 **Buildup**
 - **Two modes, one mechanism.** Isolated piles: single-pile pickup. Dense areas:
   sweep in strips — lower the tray, run the scraper the full slide travel, dump,
-  advance one tray width, repeat. Concept A does both; the difference is software.
+  advance one *scraper* width (listing: rake ~152 mm, spade ~135 mm — narrower
+  than the ~229 mm tray), repeat. Concept A does both; the difference is software.
 - **Capacity.** One scene like the photo is many tray loads, so each dump must be
   quick and the bin must hold several days from two dogs. Bin volume should come
   from measurement (measurements.md §5), not a guess.
@@ -186,6 +187,21 @@ will stay on the turf. Implications:
   and a **fail-safe brake** so loss of power never lets the robot roll downhill
   (worm-gear drive or a brake that engages when power is off; hoverboard hub motors
   alone don't hold position).
+
+### 2.12 What the listing tells us (provisional)
+
+From [`references/pawler-listing-specs.md`](../references/pawler-listing-specs.md):
+
+- **Light tools.** The whole set with handles is ~1.36 kg, so the tray alone is
+  light. Its own weight won't give the downforce you apply by hand: plan on
+  bolt-on weights from the start (D5).
+- **Tray handle socket is roughly vertical** when the tray sits flat, on the
+  center of the back wall. The tray mount clamps a near-vertical handle section,
+  which affects arm geometry and the dump swing. Measure the angle.
+- **Scraper narrower than tray** (152 / 135 mm vs. ~229 mm): good, the tool fits
+  inside the lip with margin, but strip width is set by the scraper, not the tray.
+- **Open front, sides sloping to the lip:** waste can roll out sideways near the
+  lip; sweep toward the tray's centerline.
 
 ## 3. Configurations evaluated
 
