@@ -136,6 +136,14 @@ will stay on the turf. Implications:
   next job harder. Favor fewer moving parts, open designs that shed debris, and
   parts that are easy to hose off.
 
+- **Base station (D13).** The robot empties a small onboard hopper into a
+  stationary bin instead of carrying a whole buildup. Size the hopper for a normal
+  daily run; buildup days make extra trips. Preferred: the station has a fixed
+  bar or ramp that tips the hopper as the robot backs in (no extra motor). Cost:
+  the robot must find and align with the station, and each trip adds time and turf
+  wear. In Phase 1 the "bin" behind the tray stands in for this hopper; the
+  chassis (Phase 3) must leave room for it to tip.
+
 **Hoses**
 - **Lift-only actuation helps.** A tool that lands on a hose just rests on it rather
   than crushing it. But the tray can't seal over a hose, so the robot should not
