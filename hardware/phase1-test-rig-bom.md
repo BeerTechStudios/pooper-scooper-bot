@@ -47,7 +47,8 @@ wrench (7/16 in) fits all.
 | 9 | Flat washer 1/4 in | 20 | | $2–3 |
 | 10 | Fender washer 1/4 × 1-1/4 in | 12 | load spreading; also downforce weights | $2–4 |
 | 11 | Nylon washer 1/4 in | 4 | pivot bushings | $1–3 |
-| 12 | Machine screw #8-32 × 3/4 in + nuts | 16 | drawer slide and hinge to aluminum | $3–5 |
+| 12a | Machine screw #8-32 × 1-1/4 in + nylock nuts | 6 | drawer slide through the 1 in tube (both walls) | $2–4 |
+| 12b | Machine screw #8-32 × 3/4 in + nylock nuts | 10 | hinge and carriage plate to flat bar / slide | $2–4 |
 | 13 | 2×4 × 8 ft | 1 | test frame | $4–6 |
 | 14 | Plywood or OSB ~2 × 2 ft, 1/2 in (project panel) | 1 | frame base / pivot mount | $8–15 |
 | 15 | Exterior wood screws 2-1/2 in, small box | 1 | frame | $6–9 |
