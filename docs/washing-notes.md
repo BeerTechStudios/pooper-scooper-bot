@@ -45,7 +45,7 @@ a person, which may let a smaller pump do the job.
 
 | Option | How it meets "close, fixed height, always moving" | Concerns |
 |---|---|---|
-| ~~Pressure-washer surface cleaner~~ **Ruled out (owner has used one: doesn't help enough on dried smears)** | Hood holds nozzles at a fixed height; water-driven spinning bar never dwells; hood + brush skirt is the splash guard; off the shelf | Needs pressure-washer pressure and flow → pressure-washer pump and larger battery; check nozzle height suits turf |
+| Pressure-washer surface cleaner — **not for smear removal** (owner: doesn't help enough on dried smears) but **good at removing smell**: keep as a separate later attachment / compartment for a final deodorizing wash | Hood holds nozzles at a fixed height; water-driven spinning bar never dwells; hood + brush skirt is the splash guard; off the shelf | Needs pressure-washer pressure and flow → pressure-washer pump and larger battery; check nozzle height suits turf |
 | **Single nozzle on the scraper slide carriage (leading option)** | Slide gives back-and-forth motion; floating scraper arm keeps height constant; no extra actuator | Water and grime on the slide; less proven; one nozzle covers a narrow band |
 | Robot drives slowly with a fixed nozzle bar | Simple | Drive speed control at very low speed on a slope; uneven height over bumps |
 

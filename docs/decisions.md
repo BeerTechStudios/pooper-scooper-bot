@@ -27,3 +27,5 @@ Record decisions here as they are made, with the reason. Mark each as
 | D19 | 2026-12-01 | Provisional | Base station sits on a level pad the robot drives fully onto, with a gentle ramp edge; hopper empties while level | Simpler and more reliable than a hopper that must dump at any slope angle |
 | D20 | 2026-12-01 | Decided | Loss of power must never let the robot roll: drive must hold or brake when unpowered | Safety on a steep slope with children and pets |
 | D21 | 2026-12-01 | Open | Wash delivery: targeted single nozzle (leading: on the scraper slide carriage) vs. fixed nozzle bar. Surface cleaner ruled out — owner has used one and it doesn't help enough | Owner: 4–6 in normally, ~1 in for stubborn smears, spray must keep moving or it holes the turf. See washing-notes.md |
+| D22 | 2026-12-01 | Decided | Surface cleaner = later accessory (own compartment) for smell removal, not primary smear removal | Owner experience |
+| D23 | 2026-12-01 | Decided | Buy Phase 1 test-rig parts before CAD, if ≤ $100; rig is adjustable (rows of holes, bolted) so it can find the geometry | Owner request; parts are cheap and generic; only handle OD blocks the order |
