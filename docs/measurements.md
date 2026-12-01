@@ -60,7 +60,8 @@ Listing says "36+\"" handle with push-pin joints. Record each handle separately 
 | Handle flex: free length tested | | |
 | Handle flex: load hung at end | | e.g. 1 L water bottle ≈ 1 kg |
 | Handle flex: deflection at end | | |
-| Your normal downforce on the tray | | press on a bathroom scale on turf |
+| Your normal downforce on the tray | **≈2 lb (0.9 kgf, ≈9 N); range 1.5–3 lb (≈7–13 N) depending on spot** | owner, 2026-12-01; force needed for the tray to flex into the local slope |
+| **Where does the tray flex?** | | push as normal and watch: handle tube bending, push-button joint play, socket bracket, or tray body? |
 | Force to drag rake across turf | | luggage scale, normal pressure |
 | Force to drag spade across turf | | luggage scale, normal pressure |
 

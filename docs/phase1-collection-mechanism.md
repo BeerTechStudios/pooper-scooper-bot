@@ -182,6 +182,22 @@ it's not enough, the cheapest fix is a single bolt pivot letting the tray roll a
 few degrees about the arm's axis — one bolt, not a gimbal. Don't add it unless the
 test shows the need. The narrower scraper (135–152 mm) conforms more easily.
 
+**Downforce needed (owner, T2):** ≈2 lb (≈9 N), 1.5–3 lb (≈7–13 N) depending on
+the spot, to make the tray flex into the local slope.
+
+- Gravity gives a *constant* force, so set it near the top of the range (~3 lb)
+  and check in T3/T6 that this doesn't dig in or crush turf where 1.5 lb suffices.
+  If it doesn't, one setting covers the yard: no adjustment mechanism needed.
+- In concept A the arm, slide and scraper also bear on the tray through the pivot;
+  they may supply most of the 3 lb, or too much (then counterweight behind the
+  pivot). The CAD model should report tray contact force vs. slide extension.
+- **Where the compliance comes from decides the mount.** By hand the force acts at
+  the end of a ~960 mm handle. A short clamped handle section is far stiffer
+  (bending stiffness ∝ 1/L³: half the length ≈ 8× the force for the same
+  deflection). If the flex is in the tube, keep a long free section between clamp
+  and tray; if it's in the socket bracket, joint play or the tray body, clamp length
+  doesn't matter. Find out before designing the mount (measurements.md §4).
+
 **Measured tool weights (owner, ±0.1 lb):** tray ≈ 0.68 kg (1.5 lb), rake and
 spade ≈ 0.45 kg (1.0 lb) each. The tray's own weight presses ≈ 6 N on the ground —
 far less than a hand push, so bolt-on weight is certain (D5); T2 tells us how much.
