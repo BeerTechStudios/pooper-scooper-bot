@@ -6,6 +6,10 @@
 > everything bolted) because its job is to *find* the right geometry; the
 > parametric CAD model follows from what the rig proves.
 >
+> Scope: **pickup only** — no washing parts. The wooden frame is a temporary
+> stand-in for the chassis; the arm, slide, hinge and clamps carry forward to the
+> robot. The real chassis is designed separately for the full final payload (D24).
+>
 > Concept: [`docs/phase1-collection-mechanism.md`](../docs/phase1-collection-mechanism.md) (concept A).
 
 ## Blocking measurements

@@ -196,7 +196,8 @@ Differential drive with two geared DC motors with encoders has been discussed;
 2WD, 4WD and other inexpensive configurations should be evaluated first. Avoid
 expensive commercial robotics platforms unless demonstrably cheaper than building.
 Candidate to evaluate first: used hoverboard hub motors (strong, cheap, built-in
-wheels and hall sensors; open-source FOC controller firmware). Motor selection must account for loaded weight, wheel diameter, terrain, slopes,
+wheels and hall sensors; open-source FOC controller firmware). **Size the chassis once for the final payload (D24, target ≈ 40 kg gross on ~25°)** —
+no throwaway first robot. Motor selection must account for loaded weight, wheel diameter, terrain, slopes,
 collection forces, and water capacity.
 
 ## 8. Electronics and Software
