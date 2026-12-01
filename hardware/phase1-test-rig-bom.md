@@ -24,28 +24,50 @@
 
 ## Parts
 
-| # | Part | Qty | Purpose | Est. price | Notes |
-|---|---|---|---|---|---|
-| 1 | Full-extension ball-bearing drawer slide, 14 in or 16 in, side mount | 1 pair | scraper extend/retract | $10–18 | only one needed; the second is a spare or the stationary rig's other side |
-| 2 | Aluminum square tube 1 × 1 in, 1/16 in wall, 48 in | 1 | tray arm spine; slide mounts to it | $18–25 | |
-| 3 | Aluminum flat bar 1 × 1/8 in, 36 in | 1 | scraper hanger arm, carriage plate, brackets | $8–12 | |
-| 4 | Steel corner braces / angle brackets, ~3 in | 4 | pivot bearings, slide and hinge mounting | $5–8 | |
-| 5 | Butt hinge, 2–3 in, steel or stainless | 1–2 | scraper hinge | $4–8 | |
-| 6 | ⚠ Cushioned (rubber-lined) loop clamps or 2-hole straps sized to handle OD | 4 | clamp tool handle sections without damaging them | $5–10 | size after measurement 1 |
-| 7 | Stainless worm-gear hose clamps, assorted | 4 | backup / extra handle grip | $4–6 | |
-| 8 | 1/4-20 bolts 2–3 in, nylock nuts, flat + fender washers (assortment or bulk) | ~20 sets | pivots and all joints | $8–15 | skip if you have an assortment |
-| 9 | Nylon washers 1/4 in | 1 pack | pivot bushings (smooth, cheap) | $3–5 | |
-| 10 | Paracord or nylon rope, 50 ft | 1 | manual pull cords (lift, slide, scraper) | $5–8 | |
-| 11 | Small pulleys, ~1 in | 2–3 | cord routing for slide and scraper lift | $5–8 | |
-| 12 | 2×4 lumber, 8 ft | 1–2 | test frame (stand-in for the chassis) | $4–10 | use scrap if available |
-| 13 | Plywood ~2 × 2 ft, 1/2 in | 1 | frame base / pivot mount | $10–15 | use scrap if available |
-| 14 | Wood screws, exterior, 2.5 in | 1 box | frame | $6–10 | skip if you have them |
-| 15 | Luggage scale (digital) | 1 | force tests T7 (motor sizing later) | $8–12 | |
-| — | Downforce weights | — | tune tray pressure | $0 | large washers, nuts, a bag of gravel — whatever is on hand |
-| — | Bin | — | catch the dump | $0 | a bucket |
+Owner has tools but no hardware or lumber on hand. Split by store for speed and
+price: **Home Depot / Lowe's same-day pickup** for stock, lumber and loose
+fasteners (buy fasteners individually from the bins, not kits); **Amazon** for
+items sold cheaply in multi-packs. Everything 1/4-20 where possible so one
+wrench (7/16 in) fits all.
 
-**Estimated total: ≈ $105–170 all new; ≈ $60–100 with scrap wood, an existing
-bolt/screw supply and a bucket.**
+### Home Depot / Lowe's (pickup)
+
+| # | Part | Qty | Purpose | Est. price |
+|---|---|---|---|---|
+| 1 | Full-extension ball-bearing drawer slide, 14 in or 16 in, side mount | 1 pair | scraper extend/retract (one used, one spare) | $10–18 |
+| 2 | Aluminum square tube 1 × 1 in, 1/16 in wall, 48 in | 1 | tray arm spine | $18–25 |
+| 3 | Aluminum flat bar 1 × 1/8 in, 36 in | 1 | scraper hanger, carriage plate, small brackets | $8–12 |
+| 4 | Corner brace / angle bracket, ~3 in, steel | 4 | pivot bearings, slide and hinge mounts | $5–8 |
+| 5 | Butt hinge, ~2 in, steel or stainless | 1 | scraper hinge | $3–6 |
+| 6 | Bolt 1/4-20 × 3 in | 4 | main pivot, weight stack, spares | $2–4 |
+| 7 | Bolt 1/4-20 × 1-1/2 in | 8 | clamps to arm, brackets | $3–5 |
+| 8 | Nylock nut 1/4-20 | 12 | | $2–4 |
+| 9 | Flat washer 1/4 in | 20 | | $2–3 |
+| 10 | Fender washer 1/4 × 1-1/4 in | 12 | load spreading; also downforce weights | $2–4 |
+| 11 | Nylon washer 1/4 in | 4 | pivot bushings | $1–3 |
+| 12 | Machine screw #8-32 × 3/4 in + nuts | 16 | drawer slide and hinge to aluminum | $3–5 |
+| 13 | 2×4 × 8 ft | 1 | test frame | $4–6 |
+| 14 | Plywood or OSB ~2 × 2 ft, 1/2 in (project panel) | 1 | frame base / pivot mount | $8–15 |
+| 15 | Exterior wood screws 2-1/2 in, small box | 1 | frame | $6–9 |
+| 16 | Paracord or nylon rope, ~50 ft | 1 | pull cords | $5–8 |
+| 17 | Screw eyes, small | 4 | cord guides (instead of pulleys) | $2–3 |
+| | **Subtotal** | | | **≈ $86–138** |
+
+### Amazon
+
+| # | Part | Qty | Purpose | Est. price |
+|---|---|---|---|---|
+| 18 | ⚠ Rubber-cushioned loop clamps (P-clamps), stainless, sized to handle OD | pack (need 4) | clamp tool handles without crushing them | $6–10 |
+| 19 | Digital luggage scale | 1 | force tests for motor sizing (optional: bathroom scale works for some) | $8–12 |
+| | **Subtotal** | | | **≈ $6–22** |
+
+**Estimated total ≈ $92–160.** To stay near $100: skip the luggage scale for now,
+choose the 14 in slide, buy the smallest plywood project panel, and use any scrap
+lumber you can find. Prices are rough estimates, not checked today.
+
+### On hand (no purchase)
+
+Downforce weights (extra fender washers, nuts, a bag of gravel), bucket as bin.
 
 ## Tools assumed
 
