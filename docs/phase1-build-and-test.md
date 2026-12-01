@@ -1,5 +1,9 @@
 # Phase 1 — Test Rig Build and Test Guide
 
+> ⚠ **On hold — do not build from this version.** The layout changed to the
+> under-body concept (D25). This guide will be rewritten for a compact box-frame
+> stand with the tray and spade underneath. The parts list is mostly unchanged.
+
 > **Status: draft, written before the parts arrived.** Geometry is deliberately
 > adjustable; numbers below are starting points, not measured values. Parts list:
 > [`hardware/phase1-test-rig-bom.md`](../hardware/phase1-test-rig-bom.md).

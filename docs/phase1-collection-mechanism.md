@@ -1,5 +1,11 @@
 # Phase 1 — Manual Collection Mechanism: Review and Recommendation
 
+> **Update 2026-12-01 — layout changed (D25).** At the owner's challenge, the
+> recommended packaging is now the **center / under-body layout (concept E,
+> §3.1)**. The physics principles below (gravity contact, lift-only actuation,
+> floating hinged scraper, drawer-slide sweep, clamped handles) all still apply;
+> the long over-the-top arm swing (concept A's packaging) does not.
+
 > **Status: proposal.** Nothing here has been built, measured or tested. All
 > dimensions are provisional until [`measurements.md`](measurements.md) is filled in.
 > Covers brief §13 steps 1–5 and 10. CAD (step 6–7), BOM (step 8) and assembly
@@ -261,7 +267,52 @@ it works better than expected on turf, it wins on cost.
 but the dump collision means rebuilding for Phase 2. That violates "prototypes
 should become part of the finished robot."
 
-## 4. Recommended concept in detail
+### 3.1 Concept E — center / under-body layout (recommended, D25)
+
+Owner challenge: a ~1 m arm sweeping 180° over the top is a poor fit for an
+unsupervised robot near children and pets. Agreed. Concept E keeps concept A's
+mechanism but packages it **under the robot body, between the wheels, inside a
+skirt**, like a robot vacuum:
+
+```
+ side view, robot facing right (not to scale)
+            ____________________________________
+           |  hopper  |   electronics / water   |    camera ->
+           |__________|__o pivot___[==slide==]__|  (looks ahead)
+    rear   |  tips    |   \ short    |  hinge   |   front
+   wheel ( O )  back  |    \ arm   spade        |  ( O ) wheel
+           |__________|   [tray]<--  |  <-pull  |
+ ==========================================================  turf
+```
+
+Pickup: camera sees waste ahead → robot drives over it (waste passes between the
+wheels) until it lies between spade and tray → spade drops beyond it and pulls it
+back into the forward-facing tray → tray lifts on a **short** arm and tips back
+into an internal hopper (≈120–150°, small radius, enclosed). Dense buildup: repeat
+strip by strip.
+
+| | Concept A (arm out front, over-the-top dump) | Concept E (under-body) |
+|---|---|---|
+| Safety, unsupervised | large exposed swing; hard to guard | enclosed; skirt guards pinch points |
+| Slope stability | mass swings high and back during dump | mass stays low and central |
+| Footprint | needs clearance for the swing | compact |
+| Weather / debris | exposed | sheltered |
+| Seeing the waste during pickup | camera can watch | camera can't see under the body; relies on seeing it ahead + wheel odometry |
+| Wheels vs. waste | wheels behind the pickup | wheels straddle the pickup strip; turning near piles needs care |
+| Ground clearance | not critical | body must clear waste, hoses, bumps (~100 mm+) |
+| Service access | easy | needs a removable panel or lift-off top |
+
+Concept E is recommended for the robot. Its weaknesses are software and
+packaging problems, not safety problems.
+
+**Station emptying (D13) with concept E:** the hopper sits at the rear, hinged at
+its bottom rear edge. The robot backs onto the level pad; a fixed bar on the
+station catches a tab or roller on the hopper and tips it backward. Put the trash
+can **below the downhill edge of the pad** (the pad is built out from the slope, so
+that edge is naturally a drop) and the hopper tips over the edge into it. Driving
+away lets the hopper fall back.
+
+## 4. Concept A in detail (superseded packaging, kept for reference)
 
 ```
            side view, tray lowered (not to scale)

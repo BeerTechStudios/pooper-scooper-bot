@@ -9,9 +9,9 @@ Record decisions here as they are made, with the reason. Mark each as
 | D1 | 2026-12-01 | Decided | Start with Phase 1 (manual collection module) only | Brief §13 |
 | D2 | 2026-12-01 | Decided | Reuse the owned Pawler tray, rake and spade (ASIN B09TQ75L6R); do not cut handles yet. (Brief originally named the Misopily set by mistake.) | Brief §4, owner |
 | D3 | 2026-12-01 | Decided | No 3D printer for now; owner open to buying one if it saves money. Flag where printing helps, with reasons | Owner |
-| D4 | 2026-12-01 | Provisional | Concept A: floating head on one pivot, scraper slide mounted on the tray arm | Avoids dump collision; one module; see phase1 doc §3 |
+| D4 | 2026-12-01 | Superseded by D25 | Concept A: floating head on one pivot, scraper slide mounted on the tray arm | Avoids dump collision; one module; see phase1 doc §3 |
 | D5 | 2026-12-01 | Provisional | Ground pressure from gravity + bolt-on weights; actuators lift only (lost motion) | Terrain following without springs or suspension |
-| D6 | 2026-12-01 | Provisional | Tray lift and dump are one rotation (over the top into a bin) | Saves an actuator |
+| D6 | 2026-12-01 | Provisional (revised by D25) | Tray lift and dump are one rotation — now a short-radius tip back into an internal hopper, not an over-the-top swing | Saves an actuator |
 | D7 | 2026-12-01 | Open | Clamshell (concept C) worth a quick mockup before committing | Cheapest if it works on turf |
 | D8 | 2026-12-01 | Decided | FreeCAD for CAD, metric internally; real hardware modeled at its actual size (inch hardware converted to mm) | Brief §11 |
 | D9 | 2026-12-01 | Open | Rake vs. spade as the scraper tool | Yard photo shows many 2–4 cm fragments that may slip between rake teeth; test both in Phase 1 (T4) |
@@ -30,3 +30,4 @@ Record decisions here as they are made, with the reason. Mark each as
 | D22 | 2026-12-01 | Decided | Surface cleaner = later accessory (own compartment) for smell removal, not primary smear removal | Owner experience |
 | D23 | 2026-12-01 | Decided | Buy Phase 1 test-rig parts before CAD, if ≤ $100; rig is adjustable (rows of holes, bolted) so it can find the geometry | Owner request; parts are cheap and generic; only handle OD blocks the order |
 | D24 | 2026-12-01 | Provisional | Build the chassis once, sized for the final payload (washing, soap, surface cleaner, hopper, collection module, larger battery). Design target ≈ 40 kg gross, climbing and holding on ~25° bumpy slope | Owner: don't build a first robot that's too weak and have to buy a second. Rough budget: frame 8–10, collection 3–4, waste ≤3, water 5, pump/soap/surface cleaner 3–4, battery/electronics 4–6 kg ≈ 26–32 kg (estimates) |
+| D25 | 2026-12-01 | Provisional | Center / under-body layout (concept E): tray, spade and slide under the body between the wheels, inside a skirt; tray tips back into an internal rear hopper; hopper tips into the station trash can via a fixed bar, can placed below the pad's downhill edge | Owner: large sweeping motions are unsafe unsupervised. Safer, lower center of mass on the slope, compact, sheltered. Costs: no camera view during pickup, ≥ ~100 mm ground clearance, service access |
