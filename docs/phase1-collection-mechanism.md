@@ -312,6 +312,42 @@ can **below the downhill edge of the pad** (the pad is built out from the slope,
 that edge is naturally a drop) and the hopper tips over the edge into it. Driving
 away lets the hopper fall back.
 
+### 3.2 Motion model: copy the human sequence (D27)
+
+Owner's hand technique, adopted as the motion spec:
+
+1. Tray drops **straight down** ~1–2 cm behind the waste.
+2. Scraper drops **straight down** ~2–3 cm beyond the far side.
+3. Scraper pinches toward the tray, **staying vertical** (no tilting).
+4. Scraper **lifts, then retreats** (lifting first avoids dragging waste back out).
+5. Tray lifts and dumps by pivoting about its pole attachment into the hopper.
+
+Hardware (all under the body, concept E):
+
+| Motion | Hardware | Actuator (Phase 2) |
+|---|---|---|
+| Tray down/up | vertical drawer slide; tray handle bar (~12 in) clamped to its carriage with free length below the clamp to keep the flex; gravity + bolt-on weight down, lift-only | 1 |
+| Tray dump | pivot at the top of the tray bar on the carriage; at the top of the lift a fixed stop tips the tray back into the hopper | passive — none |
+| Scraper toward/away | horizontal drawer slide | 1 |
+| Scraper down/up, vertical | second vertical drawer slide on the horizontal carriage (replaces the hinge); gravity down, lift-only | 1 |
+
+Notes:
+- A vertical slide keeps the scraper vertical, as specified. Over a bump it rises
+  straight up instead of changing angle.
+- **Test variant:** lift the tray while the scraper still presses against the lip
+  (acts as a lid so nothing rolls out on a slope), then lift the scraper.
+- Placement tolerance: test 1–2 / 2–3 cm (owner technique) and also 3–5 cm (T8);
+  the robot will not always hit the tight numbers.
+- Robot faces uphill when possible so the tray's open front faces uphill.
+
+### 3.3 Vacuum — rejected (D26)
+
+Strips artificial-turf infill (sand / rubber granules); soft waste clogs and smears
+inside hose and fan (high maintenance); exhaust aerosolizes contamination; high
+power draw; picks up gravel, needles, leaves; rocks damage the fan. Possible later
+role: a small crumb pickup, only if tests show fragments are left behind, and only
+if the infill problem can be solved.
+
 ## 4. Concept A in detail (superseded packaging, kept for reference)
 
 ```

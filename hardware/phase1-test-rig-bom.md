@@ -10,7 +10,7 @@
 > stand-in for the chassis; the arm, slide, hinge and clamps carry forward to the
 > robot. The real chassis is designed separately for the full final payload (D24).
 >
-> Concept: [`docs/phase1-collection-mechanism.md`](../docs/phase1-collection-mechanism.md) (concept A).
+> Concept: [`docs/phase1-collection-mechanism.md`](../docs/phase1-collection-mechanism.md) — under-body layout (concept E, D25) with the motion spec in §3.2 (D27).
 
 ## Blocking measurements
 
@@ -36,11 +36,12 @@ wrench (7/16 in) fits all.
 
 | # | Part | Qty | Purpose | Est. price |
 |---|---|---|---|---|
-| 1 | Full-extension ball-bearing drawer slide, 14 in or 16 in, side mount | 1 pair | scraper extend/retract (one used, one spare) | $10–18 |
+| 1 | Full-extension ball-bearing drawer slide, 14 in, side mount | 1 pair | scraper horizontal travel (one used, one spare) | $10–18 |
+| 1b | Full-extension ball-bearing drawer slide, **10 in**, side mount | 1 pair | **vertical** tray drop and vertical scraper drop (D27) | $8–14 |
 | 2 | Aluminum square tube 1 × 1 in, 1/16 in wall, 48 in | 1 | tray arm spine | $18–25 |
 | 3 | Aluminum flat bar 1 × 1/8 in, 36 in | 1 | scraper hanger, carriage plate, small brackets | $8–12 |
 | 4 | Corner brace / angle bracket, ~3 in, steel | 4 | pivot bearings, slide and hinge mounts | $5–8 |
-| 5 | Butt hinge, ~2 in, steel or stainless | 1 | scraper hinge | $3–6 |
+| 5 | Butt hinge, ~2 in, steel or stainless | 1 | tray dump pivot (the scraper hinge is replaced by a vertical slide) | $3–6 |
 | 6 | Bolt 1/4-20 × 3 in | 4 | main pivot, weight stack, spares | $2–4 |
 | 7 | Bolt 1/4-20 × 1-1/2 in | 8 | clamps to arm, brackets | $3–5 |
 | 8 | Nylock nut 1/4-20 | 12 | | $2–4 |
@@ -64,7 +65,7 @@ wrench (7/16 in) fits all.
 | 19 | Digital luggage scale | 1 | force tests for motor sizing (optional: bathroom scale works for some) | $8–12 |
 | | **Subtotal** | | | **≈ $10–27** |
 
-**Estimated total ≈ $96–165.** To stay near $100: skip the luggage scale for now,
+**Estimated total ≈ $104–180** (incl. the second pair of slides). To stay near $100: skip the luggage scale for now,
 choose the 14 in slide, buy the smallest plywood project panel, and use any scrap
 lumber you can find. Prices are rough estimates, not checked today.
 
