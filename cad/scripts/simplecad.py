@@ -163,7 +163,7 @@ def screenshots(doc, img_dir, stem, views=("side", "angle"), size=(1600, 900)):
     v.setCameraType("Orthographic")
     out = []
     for name in views:
-        (v.viewFront if name == "side" else v.viewIsometric)()
+        {"side": v.viewFront, "top": v.viewTop}.get(name, v.viewIsometric)()
         v.fitAll()
         path = os.path.join(img_dir, "%s_%s.png" % (stem, name))
         v.saveImage(path, size[0], size[1], "White")
