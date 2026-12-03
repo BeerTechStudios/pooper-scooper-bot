@@ -103,8 +103,8 @@ a standard mount that the V4 chassis provides.
 | **V3** | V2 + 3 actuators + simple controls | after V2 | repeatability, motor sizing confirmed |
 | **V4** | Chassis + drive + brake + cameras, remote control first | separate budget | mobility, slope holding, placement accuracy |
 
-**Don't buy anything until V0 has settled the geometry.** The earlier parts list is
-withdrawn.
+**Don't buy anything until V0 has settled the geometry.** Parts for V0 and the V1 rig,
+generated from the model: [`v1-parts-list.md`](v1-parts-list.md). V0 template: `cad/v0/`.
 
 ## Open questions for the owner
 

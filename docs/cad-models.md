@@ -106,22 +106,26 @@ Findings (provisional numbers):
   casters + two drive wheels can rock on bumps; the cart's lid and rolling the cart out on
   collection day; how reliably the bin slides out and back in at the station.
 
-## 3. V0 cardboard template — `cad/v0/` (old tall layout — to be redone for the compact layout)
+## 3. V0 cardboard template — `cad/v0/`
 
-1:1 side view of the V1 tray module, to print and cut out of cardboard. Generated from
-the V1 file by `cad/scripts/v0_layout.py`.
+1:1 side view of the compact layout (§1–2), to print and cut out of cardboard. Generated
+from `cad/v1-motion-rig.FCStd` by `cad/scripts/v0_layout.py`. Parts for V0 and V1:
+[`v1-parts-list.md`](v1-parts-list.md).
 
-- `v0-tray-template_letter-tiles.pdf` — 20 US Letter pages (4 × 5). Print at 100 %
+- `v0-template_letter-tiles.pdf` — 21 US Letter pages (3 rows × 7). Print at 100 %
   ("Actual size"), check the 100 mm bar on each page, trim on the grey border, tape.
-- `v0-tray-template_full-size.pdf` — one 921 × 866 mm sheet for a print shop.
+- `v0-template_full-size.pdf` — one 1375 × 773 mm sheet for a print shop.
 
-Contents: a **backboard** (ground line, frame heights: bay floor, top rail, rear upright
-and wheel; fixed pivots F1/F2, the **cam slot** to cut out, hopper, ghost outlines of the tray along its path) and **4 cut
-pieces**: 2 links, the coupler, and one **tip piece** (tray side profile + stub +
-follower arm). Pivots: paper fasteners or 1/4 in bolts and washers. Stack, bottom to
-top: backboard, tip piece, coupler, links.
+It's a working 2D mechanism: a **backboard** with two slots to cut out — a straight
+**lift slot** for the tray's pivot and the curved **cam slot** for the follower (both
+ticked every 50 mm of lift) — plus reference lines (ground, side rail, deck, wheel,
+casters, bin, spade rails and positions, ghost trays along the motion). One **tray
+piece** (tray side + yoke + cam arm) bolts through both slots; push the pivot up and the
+cam tips it forward into the bin outline. Let it down to check the tray comes back level
+by itself (the gravity return), and where the follower sticks. A **spade piece** is
+moved by hand along the rail line.
 
-![](img/v0-tray-template_preview.png)
+![](img/v0-template_preview.png)
 
 ## 4. Robot concept, 2 motors — `cad/robot-concept-2motor.FCStd` (superseded)
 
